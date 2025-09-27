@@ -1,0 +1,35 @@
+Array
+(
+    [csrf_token] => 930a86416c99468a22a8669bb46c2081
+    [supplier_id] => 8
+    [request_date] => 2025-09-03
+    [tax_rate] => 12
+    [items] => Array
+        (
+            [0] => Array
+                (
+                    [master_item_id] => 268
+                    [name] => test
+                    [sku] => test
+                    [description] => test
+                    [unit] => pc
+                    [category] => 
+                    [qty] => 1
+                    [price] => 100
+                )
+
+            [1] => Array
+                (
+                    [master_item_id] => 293
+                    [name] => test1525
+                    [sku] => testyrtuy
+                    [description] => testing 21312412
+                    [unit] => pcs
+                    [category] => 
+                    [qty] => 1
+                    [price] => 100
+                )
+
+        )
+
+)
